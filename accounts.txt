@@ -1,0 +1,12 @@
+# Сюда вставь блок firebaseConfig из Firebase, целиком, как он там показан.
+# Пока здесь ничего не вставлено, сайт работает без аккаунтов: прогресс хранится в браузере.
+# Эти данные не секретные. Прогресс учеников защищают правила в Firestore.
+
+const firebaseConfig = {
+  apiKey: "AIzaSyDZIw9hI415w_Q9Srs97tzxoNDjmrk1P6U",
+  authDomain: "myenglish-4cca5.firebaseapp.com",
+  projectId: "myenglish-4cca5",
+  storageBucket: "myenglish-4cca5.firebasestorage.app",
+  messagingSenderId: "422598002449",
+  appId: "1:422598002449:web:d069c145bf3ca7cecf6eb0"
+};
